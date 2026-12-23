@@ -1,31 +1,42 @@
 <div align="center">
 
-# ¡Hola! Soy biyolda01 👋
+# biyolda01
 
-### 🎮 Videojuegos · ➗ Matemáticas · 💡 Resolución de problemas
+### Matemáticas · Razonamiento · Patrones
 
-Me interesan los videojuegos, las matemáticas y las ideas que conectan la lógica con la tecnología.
-
-[![Mi perfil de GitHub](https://img.shields.io/badge/GitHub-biyolda01-181717?style=for-the-badge&logo=github)](https://github.com/biyolda01)
+**El lenguaje de las estructuras, las relaciones y las ideas.**
 
 </div>
 
 ---
 
-## Sobre mí
+## Perfil
 
-- 🎮 Me gustan los videojuegos y conocer cómo funcionan.
-- ➗ Disfruto las matemáticas y los desafíos de lógica.
-- 🚀 Estoy explorando cómo combinar estos intereses con la tecnología.
+Me interesa explorar las matemáticas como una forma rigurosa de comprender relaciones, reconocer patrones y resolver problemas. Valoro la precisión, el razonamiento lógico y la búsqueda de soluciones claras.
 
-## Proyectos
+## Enfoque
 
-Puedes ver mis repositorios y proyectos aquí:
+- **Razonamiento matemático:** analizar problemas paso a paso.
+- **Patrones y estructuras:** identificar relaciones y regularidades.
+- **Resolución de problemas:** plantear, desarrollar y comprobar soluciones.
+- **Aprendizaje continuo:** profundizar en conceptos y conectar ideas.
 
-👉 [github.com/biyolda01?tab=repositories](https://github.com/biyolda01?tab=repositories)
+## Trabajo matemático
+
+Este espacio reúne ejercicios, notas y proyectos dedicados exclusivamente a las matemáticas.
+
+- **Ejercicios:** problemas y soluciones explicadas.
+- **Conceptos:** apuntes y definiciones.
+- **Exploraciones:** patrones, conjeturas y demostraciones.
+
+## Principio
+
+> La claridad de una solución comienza con la precisión del razonamiento.
 
 ---
 
 <div align="center">
-  <i>Siempre aprendiendo y buscando nuevos desafíos.</i>
+
+**Matemáticas: pensar con rigor, descubrir con curiosidad.**
+
 </div>
